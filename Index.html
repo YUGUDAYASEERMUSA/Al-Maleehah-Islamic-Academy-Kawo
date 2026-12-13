@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#762c3c">
+<meta name="description" content="Al-Maleehah Islamic Academy, Kawo Kaduna. Islamic education, Qur'an memorization, Tahfiz, Arabic studies and moral development.">
+<title>Al-Maleehah Islamic Academy | Kawo, Kaduna</title>
+<style>
+:root{
+--wine:#762c3c;
+--wine-dark:#481b28;
+--gold:#c6a15b;
+--cream:#f8f3e9;
+--white:#fff;
+--ink:#30252a;
+--muted:#756c6c;
+--shadow:0 12px 35px rgba(58,25,35,.09);
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:var(--ink);line-height:1.7;background:white}
+a{text-decoration:none;color:inherit}
+button{font:inherit;cursor:pointer}
+.topbar{background:var(--wine-dark);color:white;text-align:center;padding:8px;font-size:12px;letter-spacing:1px}
+header{background:white;position:sticky;top:0;z-index:100;box-shadow:0 3px 18px #0000000d}
+.nav{max-width:1200px;margin:auto;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:11px}
+.emblem{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--wine);font-size:25px}
+.brand strong{display:block;color:var(--wine);font-size:15px;line-height:1.3}
+.brand small{font-size:10px;color:var(--gold);letter-spacing:1.5px}
+nav{display:flex;align-items:center;gap:20px}
+nav a{font-size:12px;font-weight:bold;color:#493b40}
+nav a:hover{color:var(--gold)}
+.actions{display:flex;gap:8px;align-items:center}
+.btn{display:inline-block;background:var(--wine);color:white;padding:12px 21px;border-radius:5px;font-size:13px;font-weight:bold;border:1px solid var(--wine)}
+.btn:hover{background:var(--wine-dark)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#302018}
+.btn.outline{background:transparent;color:white;border-color:#ffffffaa}
+.lang{border:1px solid #ddd;background:white;color:var(--wine);padding:9px 12px;border-radius:5px;font-weight:bold}
+.menu{display:none;background:var(--wine);color:white;border:0;border-radius:5px;padding:9px 13px}
+.hero{min-height:590px;display:flex;align-items:center;color:white;position:relative;background:linear-gradient(90deg,#401923ed,#762c3cc9 58%,#762c3c55),url('https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:1200px;width:100%;margin:auto;padding:95px 6%}
+.eyebrow{color:#f0d9a2;letter-spacing:3px;font-size:12px;font-weight:bold}
+.hero h1{font-size:clamp(37px,6vw,68px);line-height:1.12;max-width:750px;margin:20px 0}
+.hero p{max-width:620px;color:#f6e9e8;font-size:16px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .btn{padding:14px 24px}
+section{padding:80px 6%}
+.container{max-width:1150px;margin:auto}
+.section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+.kicker{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:11px;text-transform:uppercase}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.25;color:var(--wine);margin:10px 0 15px}
+.section-head p,.muted{color:var(--muted)}
+.about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.about-panel{background:white;padding:32px;border-radius:10px;border-left:5px solid var(--gold);box-shadow:var(--shadow)}
+.about-panel h3{color:var(--wine)}
+.about-panel p{color:var(--muted)}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:25px}
+.feature{background:white;border:1px solid #eee3d7;padding:18px;border-radius:8px}
+.feature b{color:var(--wine)}
+.feature span{font-size:25px;display:block}
+.programmes{background:white}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{padding:27px;background:white;border:1px solid #eee7e2;border-radius:9px;box-shadow:var(--shadow);transition:.25s}
+.card:hover{transform:translateY(-5px)}
+.card-icon{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:var(--wine);font-size:24px}
+.card h3{color:var(--wine);margin-bottom:8px}
+.card p{font-size:14px;color:var(--muted);margin:0}
+.values{background:var(--wine-dark);color:white;text-align:center}
+.values h2{color:white}
+.values .section-head p{color:#e5d7d9}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.value{padding:25px;border:1px solid #ffffff28;border-radius:8px}
+.value strong{color:#e6c98b;font-size:19px}
+.proprietor{background:var(--cream)}
+.proprietor-box{max-width:750px;margin:auto;text-align:center;background:white;padding:40px;border-radius:12px;box-shadow:var(--shadow)}
+.avatar{width:105px;height:105px;border-radius:50%;background:var(--wine);color:white;border:4px solid var(--gold);display:grid;place-items:center;font-size:30px;margin:0 auto 18px}
+.proprietor-box h3{color:var(--wine);font-size:23px;margin:5px}
+.admissions{background:linear-gradient(120deg,var(--wine-dark),var(--wine));color:white;text-align:center}
+.admissions h2{color:white}
+.admissions p{max-width:650px;margin:15px auto 25px;color:#f0e3e5}
+.contact{background:var(--cream)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{background:white;border-radius:9px;padding:28px;box-shadow:var(--shadow)}
+.contact-card h3{color:var(--wine)}
+.contact-line{padding:13px 0;border-bottom:1px solid #eee;display:flex;gap:12px}
+.contact-line strong{color:var(--wine);display:block}
+.contact-line small{color:var(--muted)}
+footer{background:#30151f;color:white;padding:45px 6% 20px}
+.footer-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h3,footer h4{color:#e6c98b}
+footer p,footer a{color:#d9cbd0;font-size:13px}
+footer a{display:block;margin:8px 0}
+.copyright{border-top:1px solid #ffffff25;text-align:center;margin-top:30px;padding-top:20px;font-size:12px;color:#c9b8be}
+.whatsapp{position:fixed;bottom:22px;right:20px;background:#168b54;color:white;border-radius:50px;padding:13px 19px;font-size:13px;font-weight:bold;box-shadow:0 5px 20px #0003;z-index:200}
+@media(max-width:900px){
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:20px 6%;box-shadow:var(--shadow);flex-direction:column;align-items:flex-start}
+nav.open{display:flex}
+.menu{display:block}
+.about-grid{grid-template-columns:1fr}
+.cards{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.topbar{font-size:10px}
+.nav{padding:12px 4%}
+.brand strong{font-size:12px}
+.brand small{font-size:9px}
+.emblem{width:40px;height:40px}
+.actions .btn{display:none}
+.hero{min-height:530px}
+.hero-content{padding:75px 6%}
+.hero p{font-size:14px}
+section{padding:60px 6%}
+.cards,.value-grid,.contact-grid,.footer-grid{grid-template-columns:1fr}
+.features{grid-template-columns:1fr 1fr}
+.proprietor-box{padding:27px 18px}
+}
+</style>
+</head>
+<body>
+<div class="topbar" data-en="WELCOME TO AL-MALEEHAH ISLAMIC ACADEMY • KAWO, KADUNA" data-ha="BARKA DA ZUWA AL-MALEEHAH ISLAMIC ACADEMY • KAWO, KADUNA">WELCOME TO AL-MALEEHAH ISLAMIC ACADEMY • KAWO, KADUNA</div>
+
+<header>
+<div class="nav">
+<a class="brand" href="#home">
+<div class="emblem">۞</div>
+<div><strong>AL-MALEEHAH<br>ISLAMIC ACADEMY</strong><small>KNOWLEDGE • FAITH • CHARACTER</small></div>
+</a>
+<nav id="navigation">
+<a href="#home" data-en="Home" data-ha="Gida">Home</a>
+<a href="#about" data-en="About Us" data-ha="Game da Mu">About Us</a>
+<a href="#programmes" data-en="Programmes" data-ha="Darussa">Programmes</a>
+<a href="#proprietor" data-en="Management" data-ha="Shugabanci">Management</a>
+<a href="#admissions" data-en="Admissions" data-ha="Shiga Makaranta">Admissions</a>
+<a href="#contact" data-en="Contact" data-ha="Tuntuɓe Mu">Contact</a>
+</nav>
+<div class="actions">
+<button class="lang" id="languageBtn">Hausa</button>
+<a class="btn" href="#admissions">Apply Now</a>
+<button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+</div>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">WELCOME TO OUR ACADEMY</div>
+<h1>Building Knowledge. Strengthening Faith. Developing Character.</h1>
+<p>Welcome to Al-Maleehah Islamic Academy, Kawo, Kaduna — a place committed to nurturing knowledgeable, responsible and morally upright Muslims through quality Islamic education.</p>
+<div class="hero-buttons">
+<a href="#about" class="btn gold">Discover Our Academy</a>
+<a href="#admissions" class="btn outline">Admission Enquiries</a>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container">
+<div class="section-head">
+<div class="kicker">WHO WE ARE</div>
+<h2>About Our Academy</h2>
+<p>Education rooted in Islamic values, sound knowledge and excellent character.</p>
+</div>
+<div class="about-grid">
+<div>
+<h3 style="color:var(--wine)">Nurturing the Next Generation</h3>
+<p>Al-Maleehah Islamic Academy is an Islamic educational institution located in Kawo, Kaduna State, Nigeria. Our commitment is to provide students with meaningful Islamic learning and the moral foundation to become responsible members of society.</p>
+<p>We encourage discipline, respect, dedication to learning and a lifelong connection with the Qur'an and Islamic teachings.</p>
+<div class="features">
+<div class="feature"><span>📖</span><b>Qur'anic Learning</b></div>
+<div class="feature"><span>☪</span><b>Islamic Values</b></div>
+<div class="feature"><span>✦</span><b>Good Character</b></div>
+<div class="feature"><span>ع</span><b>Arabic Studies</b></div>
+</div>
+</div>
+<div class="about-panel">
+<div class="kicker">OUR FOUNDATION</div>
+<h3>Our Vision</h3>
+<p>To nurture a generation of knowledgeable, morally upright and responsible Muslims equipped with Islamic values and the knowledge to contribute positively to society.</p>
+<hr style="border:0;border-top:1px solid #eee">
+<h3>Our Mission</h3>
+<p>To provide quality Islamic education that develops sound knowledge, strong faith, good character, discipline and a lifelong commitment to learning.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="programmes" id="programmes">
+<div class="container">
+<div class="section-head">
+<div class="kicker">LEARN • GROW • EXCEL</div>
+<h2>Our Educational Programmes</h2>
+<p>Learning opportunities designed to build Islamic knowledge, confidence and character.</p>
+</div>
+<div class="cards">
+<div class="card"><div class="card-icon">📖</div><h3>Qur'an Studies</h3><p>Qur'anic reading, recitation, memorisation and proper application of Tajweed.</p></div>
+<div class="card"><div class="card-icon">☪</div><h3>Islamiyyah</h3><p>Foundational Islamic knowledge, beliefs, worship and everyday religious guidance.</p></div>
+<div class="card"><div class="card-icon">ع</div><h3>Arabic Studies</h3><p>Arabic language, reading, writing, vocabulary and understanding.</p></div>
+<div class="card"><div class="card-icon">✦</div><h3>Tahfiz Programme</h3><p>Structured Qur'an memorisation and recitation development.</p></div>
+<div class="card"><div class="card-icon">📚</div><h3>Hadith and Seerah</h3><p>Learning from the teachings and exemplary life of Prophet Muhammad (SAW).</p></div>
+<div class="card"><div class="card-icon">🤲</div><h3>Moral Development</h3><p>Respect, honesty, discipline, kindness and responsibility in daily life.</p></div>
+</div>
+</div>
+</section>
+
+<section class="values">
+<div class="container">
+<div class="section-head">
+<div class="kicker">OUR COMMITMENT</div>
+<h2>More Than Education</h2>
+<p>We believe meaningful education shapes both the mind and the character.</p>
+</div>
+<div class="value-grid">
+<div class="value"><strong>Knowledge</strong><p>Encouraging the pursuit of beneficial knowledge.</p></div>
+<div class="value"><strong>Faith</strong><p>Strengthening connection with Islamic teachings.</p></div>
+<div class="value"><strong>Character</strong><p>Promoting good manners, integrity and discipline.</p></div>
+</div>
+</div>
+</section>
+
+<section class="proprietor" id="proprietor">
+<div class="container">
+<div class="section-head">
+<div class="kicker">OUR LEADERSHIP</div>
+<h2>Meet Our Proprietor</h2>
+<p>Leadership committed to Islamic education and student development.</p>
+</div>
+<div class="proprietor-box">
+<div class="avatar">SI</div>
+<h3>Salis Ibrahim</h3>
+<p style="color:var(--gold);font-weight:bold">Proprietor</p>
+<p class="muted">Al-Maleehah Islamic Academy</p>
+<p>Dedicated to the growth of Islamic learning, sound education and positive moral development.</p>
+</div>
+</div>
+</section>
+
+<section class="admissions" id="admissions">
+<div class="container">
+<div class="kicker">TAKE THE NEXT STEP</div>
+<h2>Give Your Child a Stronger Foundation</h2>
+<p>Join a learning environment committed to Islamic knowledge, Qur'anic education and excellent character. Contact the academy for admission and registration enquiries.</p>
+<a class="btn gold" href="https://wa.me/2347062666161?text=Assalamu%20Alaikum.%20I%20would%20like%20to%20enquire%20about%20admission%20at%20Al-Maleehah%20Islamic%20Academy.">Enquire on WhatsApp</a>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+<div class="section-head">
+<div class="kicker">WE ARE HERE TO HELP</div>
+<h2>Contact the Academy</h2>
+<p>For admissions, programmes and general enquiries, please get in touch.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-card">
+<h3>School Information</h3>
+<div class="contact-line"><span>📍</span><div><strong>Address</strong><small>No. BE5 Kankara Road, Kawo, Kaduna State, Nigeria</small></div></div>
+<div class="contact-line"><span>☎</span><div><strong>Phone</strong><small><a href="tel:+2347062666161">0706 266 6161</a></small></div></div>
+<div class="contact-line"><span>💬</span><div><strong>WhatsApp</strong><small><a href="https://wa.me/2347062666161">Chat with the Academy</a></small></div></div>
+</div>
+<div class="contact-card">
+<h3>Send an Enquiry</h3>
+<p class="muted">Have a question about our educational programmes or admission process? Contact us directly through WhatsApp.</p>
+<a class="btn" href="https://wa.me/2347062666161?text=Assalamu%20Alaikum.%20I%20am%20contacting%20Al-Maleehah%20Islamic%20Academy.">Message Us</a>
+<p style="margin-top:22px"><strong style="color:var(--wine)">TikTok</strong><br><a href="https://www.tiktok.com/@salees.amana?_r=1&_t=ZS-9CBmDU26mSG" target="_blank" rel="noopener">@salees.amana</a></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="footer-grid">
+<div>
+<h3>AL-MALEEHAH ISLAMIC ACADEMY</h3>
+<p>Building Knowledge. Strengthening Faith. Developing Character.</p>
+<p>An Islamic educational institution in Kawo, Kaduna State, Nigeria.</p>
+</div>
+<div>
+<h4>Quick Links</h4>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#programmes">Programmes</a>
+<a href="#admissions">Admissions</a>
+</div>
+<div>
+<h4>Contact</h4>
+<a href="tel:+2347062666161">0706 266 6161</a>
+<a href="https://wa.me/2347062666161">WhatsApp</a>
+<a href="#contact">Kawo, Kaduna</a>
+</div>
+</div>
+<div class="copyright">© <span id="year"></span> Al-Maleehah Islamic Academy. All Rights Reserved.</div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/2347062666161?text=Assalamu%20Alaikum.%20I%20would%20like%20to%20contact%20Al-Maleehah%20Islamic%20Academy." target="_blank" rel="noopener">WhatsApp Us</a>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+
+const menu=document.getElementById("menuBtn");
+const nav=document.getElementById("navigation");
+
+menu.addEventListener("click",()=>{
+nav.classList.toggle("open");
+menu.textContent=nav.classList.contains("open")?"✕":"☰";
+});
+
+nav.querySelectorAll("a").forEach(link=>{
+link.addEventListener("click",()=>{
+nav.classList.remove("open");
+menu.textContent="☰";
+});
+});
+
+let language="en";
+document.getElementById("languageBtn").addEventListener("click",function(){
+language=language==="en"?"ha":"en";
+document.querySelectorAll("[data-en][data-ha]").forEach(element=>{
+element.textContent=element.getAttribute("data-"+language);
+});
+this.textContent=language==="en"?"Hausa":"English";
+document.documentElement.lang=language;
+});
+</script>
+</body>
+</html>
